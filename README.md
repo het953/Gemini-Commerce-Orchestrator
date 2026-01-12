@@ -416,7 +416,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 **Developer:** Het Rajpara  
 **Email:** hetrajpara223@gmail.com  
-**LinkedIn:** [linkedin.com/in/het-rajpara-682581259/]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/het-rajpara-682581259/))  
+**LinkedIn:** [linkedin.com/in/het-rajpara-682581259/](https://www.linkedin.com/in/het-rajpara-682581259/)  
 **GitHub:** [@het953](https://github.com/het953)
 
 ---
