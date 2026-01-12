@@ -1,4 +1,4 @@
-# 🤖 AI-Powered E-Commerce Chatbot
+# 🤖 Gemini-Commerce-Orchestrator
 
 A production-ready, enterprise-grade conversational AI system built with Google's Gemini 2.0 Flash API, featuring intelligent intent routing, dynamic tool calling, and stateful conversation management.
 
