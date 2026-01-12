@@ -414,10 +414,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📧 Contact
 
-**Developer:** Your Name  
-**Email:** your.email@example.com  
-**LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)  
-**GitHub:** [@yourusername](https://github.com/yourusername)
+**Developer:** Het Rajpara  
+**Email:** hetrajpara223@gmail.com  
+**LinkedIn:** [linkedin.com/in/het-rajpara-682581259/]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/het-rajpara-682581259/))  
+**GitHub:** [@het953](https://github.com/het953)
 
 ---
 
