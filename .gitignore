@@ -1,0 +1,168 @@
+# ============================================================================
+# Python AI Chatbot - .gitignore
+# ============================================================================
+
+# ========== CRITICAL: NEVER COMMIT THESE ==========
+# Environment variables (contains API keys and secrets)
+.env
+
+# Training logs (contains user conversations and PII)
+training_log.jsonl
+*.jsonl
+
+# Session data (contains user session information)
+flask_session/
+sessions/
+
+# ========== Python ==========
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# ========== IDEs and Editors ==========
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ========== OS Files ==========
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+
+# ========== Logs ==========
+*.log
+logs/
+*.log.*
+
+# ========== Temporary Files ==========
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# ========== Application Specific ==========
+# Uploaded files (if storing user uploads)
+uploads/
+user-data/
+
+# Cache directories
+cache/
+.cache/
+
+# Database files (if using SQLite for dev)
+*.db
+*.sqlite
+*.sqlite3
+
+# Configuration backups
+*.backup
+*.bak
+
+# ========== Security ==========
+# Private keys
+*.pem
+*.key
+*.cert
+
+# Certificates
+*.crt
+
+# ========== IIS/Windows Deployment ==========
+web.config
+*.config
+
+# ========== Docker ==========
+# Docker files (uncomment if not using Docker)
+# Dockerfile
+# docker-compose.yml
+
+# ========== Miscellaneous ==========
+# Compressed files
+*.zip
+*.tar.gz
+*.rar
+
+# Data files
+*.csv
+*.xlsx
+*.json
+
+# Keep example files
+!.env.example
+!requirements.txt
